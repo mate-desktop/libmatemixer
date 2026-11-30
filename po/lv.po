@@ -11,7 +11,7 @@ msgstr ""
 "Project-Id-Version: libmatemixer 1.26.0\n"
 "Report-Msgid-Bugs-To: https://mate-desktop.org\n"
 "POT-Creation-Date: 2022-10-29 15:24+0200\n"
-"PO-Revision-Date: 2026-11-19 21:20+0000\n"
+"PO-Revision-Date: 2026-11-30 08:58+0000\n"
 "Last-Translator: Rihards Prieditis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <https://translate.fedoraproject.org/projects/mate-"
 "desktop/applications/libmatemixer/lv/>\n"
@@ -480,7 +480,7 @@ msgstr "OSS mikseris %d"
 
 #: backends/oss/oss-device.c:88
 msgid "Volume"
-msgstr "Sējums"
+msgstr "Tilpums"
 
 #: backends/oss/oss-device.c:101
 msgid "PCM 2"
